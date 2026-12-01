@@ -1,5 +1,7 @@
 # Counterexamples to Global Convexity of the Coulomb Adiabatic Connection at Nuclear Ground-State Densities
 
+[Citable preprint on Zenodo (DOI: 10.5281/zenodo.24720854)](https://doi.org/10.5281/zenodo.24720854)
+
 **Xiuzhi Yang** · English preprint, 1 December 2026.
 
 - [Preprint PDF](coulomb-adiabatic-connection-convexity.pdf): two-page academic introduction followed by the complete 71-page proof text, with its original equation, section and page numbers.
