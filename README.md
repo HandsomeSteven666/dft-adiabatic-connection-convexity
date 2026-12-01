@@ -1,13 +1,19 @@
-# Counterexamples to global adiabatic-connection convexity
+# Counterexamples to Global Convexity of the Coulomb Adiabatic Connection at Nuclear Ground-State Densities
 
-[Read the 71-page research manuscript](adiabatic_connection_global_convexity_scope_and_proof.pdf) (30 November 2026).
+**Xiuzhi Yang** · English preprint, 1 December 2026.
 
-The manuscript gives analytic existence counterexamples to global convexity of the exact adiabatic-connection integrand in the standard three-dimensional, fixed-density Coulomb constrained search. A strict negative third finite difference of the fixed-density energy rules out a convex representative of the integrand, including across a possible transition where the derivative does not exist. The main construction covers the pure and canonical ensemble searches.
+- [Preprint PDF](coulomb-adiabatic-connection-convexity.pdf): two-page academic introduction followed by the complete 71-page proof text, with its original equation, section and page numbers.
+- [Supporting package](coulomb-adiabatic-connection-support.zip): editable LaTeX introduction, unmodified proof PDF and a reproducible assembly script. It does not contain an editable copy of the original proof text.
+- [Original 30 November proof manuscript](adiabatic_connection_global_convexity_scope_and_proof.pdf).
 
-- The density of an actual three-electron ground state of a finite clamped nuclear Hamiltonian with distinct unit-charge nuclei gives a counterexample. The conclusion persists under small position perturbations. This example also covers fixed diagonal spin densities, not a full local spin-vector constraint.
-- Prescribed smooth, strictly positive densities give pure-singlet counterexamples for every even electron number of at least six.
-- A six-electron construction gives actual unrestricted finite-nuclear ground-state densities that yield counterexamples **in the singlet-constrained search**. Separately, the unique lowest nuclear singlet has a counterexample density and may lie arbitrarily close in energy to the unrestricted ground state. This does **not** establish that the unrestricted ground state is a singlet.
+The work uses a strict negative third finite difference of the fixed-density energy to rule out an everywhere convex representative of the adiabatic-connection integrand on the stated domain. The criterion does not require differentiability at a change of minimizer.
 
-All constructions in the claimed scope use finite parameters. The manuscript does not certify decimal nuclear coordinates, neutral equilibrium geometries, or negative classical curvature on an everywhere smooth, nondegenerate, locally potential-representable branch. The manuscript has not been peer reviewed. See the [2023 conjecture discussion](https://doi.org/10.1007/s11005-023-01665-z) for the original formulation and conventions.
+- An actual three-electron ground-state density of a finite clamped unit-charge nuclear Hamiltonian gives a strict violation in the pure and canonical ensemble searches. The conclusion holds on an open set of nuclear positions.
+- Prescribed smooth, strictly positive densities give singlet-constrained examples for every even electron number at least six.
+- In a six-electron nuclear construction, an actual unrestricted ground-state density gives a violation **in the singlet-constrained search**. Separately, the density of the simple lowest nuclear singlet gives a violation, and its energy can lie arbitrarily close to the unrestricted ground energy. This does not establish that the unrestricted ground state itself is a singlet.
 
-Verify the manuscript bytes with `sha256sum -c SHA256SUMS`.
+These results are analytic existence constructions, not certified numerical geometries. They do not establish neutrality, mechanical equilibrium, or negative classical curvature on an everywhere smooth, nondegenerate, locally representable connection. See [Crisostomo et al. (2023)](https://doi.org/10.1007/s11005-023-01665-z) for the conjecture and its conventions.
+
+ChatGPT assisted with the derivations. This preprint has not been peer reviewed.
+
+Verify the new release files with `sha256sum -c SHA256SUMS-preprint.txt`; the original manuscript is separately covered by `SHA256SUMS`.
